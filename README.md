@@ -163,6 +163,3 @@ python api-examples/call_example.py
 | 支持图表类型 | 折线图 / 柱状图 / 饼图 |
 | SQL 迭代重试次数 | 最多 3 次 |
 
-## 📄 License
-
-MIT
