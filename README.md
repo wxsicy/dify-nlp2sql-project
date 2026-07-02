@@ -53,16 +53,18 @@
 
 **输出：**
 系统自动生成 SQL 查询 → 返回文字总结 + 柱状图对比各班级数学平均分。
+<img width="1919" height="1364" alt="image" src="https://github.com/user-attachments/assets/fd8b154a-6da7-4a19-a01e-d0278ba1b3f9" />
 
 ### 示例二：多表关联查询
 
 **输入：**
 ```
-对比一下每个学生期中和期末的总分变化趋势
+按平均分从低到高排一下各班的成绩
 ```
 
 **输出：**
-系统自动关联多张表 → 生成折线图展示每位学生的成绩变化趋势，并附带文字分析说明进步和退步情况。
+系统自动关联多张表 → 生成折线图展示各班平均分的变化趋势。
+<img width="1919" height="1375" alt="image" src="https://github.com/user-attachments/assets/d341bb3e-cb82-410c-8b42-31923d5fa716" />
 
 ### 示例三：占比分析
 
@@ -73,6 +75,7 @@
 
 **输出：**
 系统自动判断使用饼图 → 展示各分数段学生人数的比例分布。
+<img width="1947" height="1365" alt="image" src="https://github.com/user-attachments/assets/fc4a0d46-48bd-472f-8ff3-75034b4268fa" />
 
 ## 🚀 部署方式
 
